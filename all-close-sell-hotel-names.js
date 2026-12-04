@@ -183,6 +183,7 @@ const closeSellHotelNames = [
     "InterContinental Khao Yai Resort",
     "Travelodge Sukhumvit 11",
     "BlueSotel SMART Krabi",
+    "Sawaddi Patong Resort",
 ];
 
 
