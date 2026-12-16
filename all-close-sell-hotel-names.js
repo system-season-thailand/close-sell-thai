@@ -206,6 +206,7 @@ const closeSellHotelNames = [
     "Centara Karon Villas Phuket",
     "Andaman Pool Villas",
     "Casabay Pool Villas",
+    "Trisara Villas and Residences",
 ];
 
 
